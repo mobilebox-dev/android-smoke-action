@@ -16,7 +16,7 @@
   <a href="https://cursor.com/install-mcp?name=mobilebox&config=eyJ1cmwiOiJodHRwczovL21vYmlsZWJveC5kZXYvbWNwIn0%3D">Add to Cursor</a>
 </p>
 
-<p align="center"><sub><b>Mobilebox: Cloud phones for your agents.</b> Phones for your agents: each agent gets its own cloud Android phone over MCP, reads the screen, taps, types and installs your APK. Ready in ~20 s, $0.01/min, parked phones free.</sub></p>
+<p align="center"><sub><b>Mobilebox: Cloud phones for your agents.</b> Phones for your agents: each agent gets its own cloud Android phone over MCP, reads the screen, taps, types and installs your APK. Ready in ~1.4 s, $0.01/min, parked phones free. iPhone and iPad simulators and real Android devices on the same API.</sub></p>
 
 <p align="center">
   <a href="../../actions/workflows/test.yml"><img src="../../actions/workflows/test.yml/badge.svg" alt="test"></a>
@@ -28,7 +28,7 @@
 
 ## Usage
 
-**1. Get a key.** [Sign up with GitHub](https://mobilebox.dev/signup) ($2 of credit, 200 runs) and create an agent key in the [dashboard](https://mobilebox.dev/dashboard). Add it to your repository as the secret `MOBILESANDBOX_API_KEY`.
+**1. Get a key.** [Sign up](https://mobilebox.dev/signup) (new workspaces get free credit; a run costs $0.01) and create an agent key in the [dashboard](https://mobilebox.dev/dashboard). Add it to your repository as the secret `MOBILESANDBOX_API_KEY`.
 
 **2. Add the step after your build.**
 
